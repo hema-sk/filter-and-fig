@@ -67,7 +67,7 @@ This project is a static website and can be hosted directly using GitHub Pages.
 
 Once deployment is complete, the website will be available at:
 
-`https://YOUR-USERNAME.github.io/filter-and-fig/`
+`https://hema-sk.github.io/filter-and-fig/`
 
 ## 🖼️ Images & Assets
 
